@@ -69,3 +69,30 @@ footer{font-size:12px;flex-wrap:wrap;line-height:1.7}
   line-height: 1.6;
   letter-spacing: .6px;
 }
+
+/* Speaking and professional service */
+:root{--muted:#596458}
+.site-header .nav-links{gap:24px}
+.intro h1{font-size:clamp(64px,7.3vw,103px)}
+.event-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:start;gap:28px 34px;padding:30px;border:1px solid var(--line);border-radius:8px;background:#fcfcf8}
+.event-copy{padding:12px 4px}
+.event-copy .eyebrow,.event-row .eyebrow{margin-bottom:12px}
+.event-feature h3,.event-row h3{font:400 clamp(30px,3.6vw,46px)/1.03 var(--serif);margin:0 0 12px;color:var(--ink)}
+.event-feature .event-meta,.event-row .event-meta{font-size:15px;line-height:1.5;color:var(--muted);margin-bottom:18px}
+.event-copy p:not(.eyebrow):not(.event-meta),.event-row p:not(.eyebrow):not(.event-meta),.service-intro{font-size:18px;line-height:1.65;max-width:62ch}
+.event-link{font-weight:600;color:var(--accent);font-size:15px;display:inline-block;line-height:1.5}
+.event-feature figure{margin:0;min-width:0}
+.event-feature figcaption{display:block;margin:9px 0 0;font-size:14px;line-height:1.5}
+.event-feature img{display:block;width:100%;height:auto;border-radius:4px;background:var(--surface)}
+.event-gallery{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.event-gallery img{height:clamp(200px,29vw,365px);object-fit:cover;object-position:center}
+.event-gallery figure:first-child img{object-position:center 41%}
+.event-row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:30px;margin-top:34px;border-top:1px solid var(--line);padding-top:32px}
+.event-row .eyebrow{margin-top:6px}
+.review-venues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 0;padding:0;list-style:none}
+.review-venues li{border:1px solid var(--line);border-radius:6px;background:#fcfcf8;padding:20px}
+.review-venues strong,.review-venues span{display:block}
+.review-venues strong{margin-bottom:6px;color:var(--accent);font-size:18px}
+.review-venues span{font-size:15px;line-height:1.6;color:var(--muted)}
+@media(max-width:900px){.site-header .nav-links{gap:16px}}
+@media(max-width:680px){.event-feature,.event-row,.review-venues{grid-template-columns:1fr}.event-feature{padding:18px;gap:16px}.event-copy{padding:3px 0}.event-row{gap:0}.event-gallery{grid-template-columns:1fr;gap:16px}.event-gallery img{height:auto;max-height:350px;object-fit:contain;background:#eee9e2}.review-venues{gap:10px}.review-venues li{padding:14px 16px}.intro h1{font-size:clamp(55px,12vw,80px)}}
